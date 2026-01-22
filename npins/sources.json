@@ -35,9 +35,9 @@
       },
       "branch": "nixos-25.11",
       "submodules": false,
-      "revision": "d9bc5c7dceb30d8d6fafa10aeb6aa8a48c218454",
-      "url": "https://github.com/NixOS/nixpkgs/archive/d9bc5c7dceb30d8d6fafa10aeb6aa8a48c218454.tar.gz",
-      "hash": "1fmgk95zsz29nb5c2928yfbd619j4742qjpm7y0g49z3bwm4zd6b"
+      "revision": "3ceaaa8bc963ced4d830e06ea2d0863b6490ff03",
+      "url": "https://github.com/NixOS/nixpkgs/archive/3ceaaa8bc963ced4d830e06ea2d0863b6490ff03.tar.gz",
+      "hash": "1wkfvykb0lhhvhbkkq51rmxs84mmh4b81zwcj9bz2a0khqj134dh"
     },
     "npins-updater": {
       "type": "Git",
