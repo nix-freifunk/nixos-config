@@ -22,9 +22,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "4d33a8a3a7c0fe26a78e1ff60c7761deea5442e6",
-      "url": "https://github.com/nix-freifunk/nix-freifunk/archive/4d33a8a3a7c0fe26a78e1ff60c7761deea5442e6.tar.gz",
-      "hash": "1jnzmwf4h5q2p3604gjd22qcl20008yirbjwmlgcwmx5nb4070rj"
+      "revision": "0bd01cc76c85d3c5cd355f5ce16ea1a0e201477f",
+      "url": "https://github.com/nix-freifunk/nix-freifunk/archive/0bd01cc76c85d3c5cd355f5ce16ea1a0e201477f.tar.gz",
+      "hash": "07lrghkzm53kcidy310ia1596hbqfg2qjxxjpry0syhdiip1ka39"
     },
     "nixpkgs": {
       "type": "Git",
